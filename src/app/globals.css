@@ -3,6 +3,9 @@
 :root {
   --background: #ffffff;
   --foreground: #171717;
+  --color-theme-rgb: 113 221 174;
+  --color-theme: #71DDAE;
+
 }
 
 @theme inline {
